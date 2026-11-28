@@ -511,11 +511,6 @@ This started as a hackathon build, but improvements are welcome.
 
 ---
 
-## Project history
-
-AEGIS-Eco began as a hackathon project (SOCF 2.0) with the camera-based occupancy pipeline, relay control and dashboard, and was extended for a later hackathon with temperature-aware fan control, the sensor failsafe, SQLite history, live updates and API-key protection. The commit history in this repository reflects when the files were added here, not when the earlier work was first written.
-
----
 
 ## License
 
