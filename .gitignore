@@ -1,0 +1,7 @@
+*.log
+.env
+yolov8n.pt
+__pycache__/
+*.db
+*.db-shm
+*.db-wal
