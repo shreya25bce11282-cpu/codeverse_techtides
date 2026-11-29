@@ -60,8 +60,8 @@ WEATHER_PARAMS = {
 TEMP_DIFF_THRESHOLD = 1.0  # °C
 
 # Fan hysteresis thresholds 
-FAN_ON_TEMP = 26.0   # °C, fan switches on above this
-FAN_OFF_TEMP = 24.0  # °C, fan switches off below this
+FAN_ON_TEMP = 20.0   # °C, fan switches on above this
+FAN_OFF_TEMP = 15.0  # °C, fan switches off below this
 
 # How long to keep treating the room as "occupied" after the sensor reports
 # 0 people, before actually cutting fan/lights. The camera node posts a fresh
